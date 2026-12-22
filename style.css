@@ -1,0 +1,697 @@
+
+/* General Website Styling */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f3eb;
+    color: #333;
+    line-height: 1.6;
+}
+
+
+/* Navigation Bar */
+
+header {
+    background-color: #38251c;
+    padding: 15px 40px;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: #ffffff;
+    font-size: 28px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+nav ul li a:hover {
+    color: #d6a45d;
+}
+
+
+/* Hero Section */
+
+
+.hero {
+    background: linear-gradient(
+        rgba(0, 0, 0, 0.25),
+        rgba(0, 0, 0, 0.25)
+    ),
+    url("images/coffee.jpg");
+
+    background-size: cover;
+    background-position: center 60%;
+    background-repeat: no-repeat;
+
+    height: 580px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    color: white;
+    padding: 20px;
+}
+
+
+
+.hero h1 {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 20px;
+    margin-bottom: 25px;
+}
+
+
+/* Button */
+
+.btn {
+    background-color: #a66a35;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.btn:hover {
+    background-color: #75451f;
+}
+
+
+/* Introduction Section */
+
+.introduction {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.introduction h2 {
+    color: #6b4226;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.introduction p {
+    max-width: 700px;
+    margin: auto;
+}
+
+
+/* Features Section */
+
+.features {
+    text-align: center;
+    padding: 50px 20px;
+    background-color: #eee2d2;
+}
+
+.features h2 {
+    color: #6b4226;
+    margin-bottom: 30px;
+}
+
+.feature-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.feature {
+    background-color: white;
+    padding: 25px;
+    width: 280px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+.feature h3 {
+    color: #8b542e;
+    margin-bottom: 10px;
+}
+
+
+/* Footer */
+
+footer {
+    background-color: #38251c;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+
+/* Mobile Responsive Design */
+
+@media (max-width: 650px) {
+
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+}
+
+/* ABOUT PAGE */
+
+.about-hero {
+    background-color: #6b4226;
+    color: white;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.about-hero h1 {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.about-hero p {
+    font-size: 18px;
+}
+
+.about-content {
+    text-align: center;
+    padding: 50px 20px;
+    max-width: 900px;
+    margin: auto;
+}
+
+.about-content h2 {
+    color: #6b4226;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.about-values {
+    text-align: center;
+    padding: 50px 20px;
+    background-color: #eee2d2;
+}
+
+.about-values h2 {
+    color: #6b4226;
+    margin-bottom: 30px;
+}
+
+/* MENU PAGE */
+
+.menu-header {
+    background-color: #6b4226;
+    color: white;
+    text-align: center;
+    padding: 70px 20px;
+}
+
+.menu-header h1 {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.menu-header p {
+    font-size: 18px;
+}
+
+
+/* Menu Sections */
+
+.menu-section {
+    padding: 50px 30px;
+    text-align: center;
+}
+
+.menu-section h2 {
+    color: #6b4226;
+    font-size: 30px;
+    margin-bottom: 30px;
+}
+
+
+/* Menu Cards */
+
+.menu-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.menu-card {
+    background-color: white;
+    width: 280px;
+    padding: 15px;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s;
+}
+
+.menu-card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    display: block;
+}
+
+.menu-card:hover {
+    transform: translateY(-8px);
+
+}
+
+.menu-card:hover {
+    transform: translateY(-8px);
+}
+
+.menu-card h3 {
+    color: #6b4226;
+    font-size: 22px;
+    margin-bottom: 12px;
+}
+
+.menu-card p {
+    color: #555;
+    margin-bottom: 15px;
+}
+
+.menu-card h4 {
+    color: #a66a35;
+    font-size: 20px;
+}
+
+
+/* Snacks Background */
+
+.snacks {
+    background-color: #eee2d2;
+}
+
+/* GALLERY PAGE */
+
+.gallery-header {
+    background-color: #6b4226;
+    color: white;
+    text-align: center;
+    padding: 70px 20px;
+}
+
+.gallery-header h1 {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.gallery-header p {
+    font-size: 18px;
+}
+
+
+/* Gallery Section */
+
+.gallery-section {
+    padding: 50px 30px;
+    text-align: center;
+}
+
+.gallery-section h2 {
+    color: #6b4226;
+    font-size: 30px;
+    margin-bottom: 30px;
+}
+
+
+/* Gallery Layout */
+
+.gallery-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.gallery-item {
+    width: 320px;
+    background-color: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s;
+}
+
+.gallery-item:hover {
+    transform: translateY(-8px);
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    display: block;
+}
+
+.gallery-item h3 {
+    color: #6b4226;
+    padding: 18px;
+}
+
+/* GALLERY PAGE */
+
+.gallery-header {
+    background-color: #6b4226;
+    color: white;
+    text-align: center;
+    padding: 70px 20px;
+}
+
+.gallery-header h1 {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.gallery-header p {
+    font-size: 18px;
+}
+
+
+/* Gallery Section */
+
+.gallery-section {
+    padding: 50px 30px;
+    text-align: center;
+}
+
+.gallery-section h2 {
+    color: #6b4226;
+    font-size: 30px;
+    margin-bottom: 30px;
+}
+
+
+/* Gallery Layout */
+
+.gallery-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.gallery-item {
+    width: 320px;
+    background-color: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s;
+}
+
+.gallery-item:hover {
+    transform: translateY(-8px);
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    display: block;
+}
+
+.gallery-item h3 {
+    color: #6b4226;
+    padding: 18px;
+}
+
+/* CONTACT PAGE */
+
+.contact-header {
+    background-color: #6b4226;
+    color: white;
+    text-align: center;
+    padding: 70px 20px;
+}
+
+.contact-header h1 {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.contact-header p {
+    font-size: 18px;
+}
+
+
+/* Contact Layout */
+
+.contact-section {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 40px;
+    padding: 60px 30px;
+    flex-wrap: wrap;
+}
+
+
+/* Contact Information */
+
+.contact-info {
+    width: 350px;
+    padding: 25px;
+}
+
+.contact-info h2,
+.contact-form h2 {
+    color: #6b4226;
+    margin-bottom: 25px;
+}
+
+.contact-info p {
+    margin-bottom: 20px;
+    line-height: 1.8;
+}
+
+
+/* Contact Form */
+
+.contact-form {
+    background-color: white;
+    padding: 30px;
+    width: 450px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.1);
+}
+
+.contact-form label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+}
+
+.contact-form textarea {
+    resize: vertical;
+}
+
+.contact-form button {
+    background-color: #a66a35;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.contact-form button:hover {
+    background-color: #75451f;
+}
+
+
+/* Mobile Responsive Design */
+
+@media (max-width: 650px) {
+
+    .contact-section {
+        padding: 30px 15px;
+    }
+
+    .contact-info,
+    .contact-form {
+        width: 100%;
+    }
+}
+/* HOME PAGE FOOTER */
+
+.home-footer {
+    background-color: #38251c;
+    color: white;
+    text-align: center;
+    padding: 45px 20px;
+}
+
+.home-footer .copyright {
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+
+.home-footer .student-info {
+    font-size: 24px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+
+/* =========================
+   BEAUTIFUL HOME PAGE FOOTER
+========================= */
+
+
+.home-footer {
+    background: linear-gradient(
+        135deg,
+        #24150f,
+        #493024,
+        #24150f
+    );
+
+    color: #ffffff;
+    width: 100%;
+    padding: 65px 20px 35px;
+    margin-top: 60px;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+.footer-content {
+    max-width: 900px;
+    margin: auto;
+}
+
+.home-footer h2 {
+    font-size: 36px;
+    color: #dca66b;
+    margin-bottom: 10px;
+}
+
+.footer-description {
+    font-size: 16px;
+    color: #e0d0c4;
+    margin-bottom: 30px;
+}
+
+.footer-divider {
+    width: 100%;
+    max-width: 550px;
+    height: 1px;
+    background-color: #8b684d;
+    margin: 25px auto;
+}
+
+.home-footer h3 {
+    font-size: 22px;
+    color: #dca66b;
+    margin-bottom: 30px;
+}
+
+.student-details {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 22px;
+}
+
+.detail-item {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.detail-label {
+    font-size: 13px;
+    letter-spacing: 2px;
+    color: #c49a76;
+    font-weight: bold;
+}
+
+.detail-value {
+    font-size: 23px;
+    font-weight: bold;
+    color: #ffffff;
+}
+
+.copyright {
+    font-size: 14px;
+    color: #c9b8a9;
+    margin-top: 25px;
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 600px) {
+
+    .home-footer {
+        padding: 45px 15px 25px;
+    }
+
+    .home-footer h2 {
+        font-size: 29px;
+    }
+
+    .detail-value {
+        font-size: 20px;
+    }
+
+}
+
+
+ 
+  
